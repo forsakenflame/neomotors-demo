@@ -6,12 +6,12 @@
   <title>Neo Motors — электромобили и гибриды из Китая в Астане</title>
   <meta name="description" content="Автосалон электромобилей Neo Motors в Астане: Li Auto, Zeekr, Denza — в наличии и под заказ из Китая. Оклейка и бронеплёнка, сервис, кредит от 10%, trade-in. ул. Алихан Бокейхан, 27/5.">
   <meta name="robots" content="noindex">
-  <meta name="theme-color" content="#0b0b0e">
+  <meta name="theme-color" content="#0a0815">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Neo Motors — автомобили нового времени">
   <meta property="og:description" content="Li Auto, Zeekr, Denza — электромобили и гибриды из Китая в наличии и под заказ. Астана, ул. Алихан Бокейхан, 27/5.">
   <meta property="og:url" content="https://forsakenflame.github.io/neomotors-demo/">
-  <meta property="og:image" content="https://forsakenflame.github.io/neomotors-demo/img/og.jpg">
+  <meta property="og:image" content="https://forsakenflame.github.io/neomotors-demo/img/og.jpg?v=4">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
@@ -23,7 +23,7 @@
     "name": "Neo Motors.kz",
     "description": "Автосалон электромобилей в Астане: Li Auto, Zeekr, Denza, кредит, trade-in.",
     "url": "https://forsakenflame.github.io/neomotors-demo/",
-    "image": "https://forsakenflame.github.io/neomotors-demo/img/og.jpg",
+    "image": "https://forsakenflame.github.io/neomotors-demo/img/og.jpg?v=4",
     "telephone": "+7 708 077 88 70",
     "address": {
       "@type": "PostalAddress",
@@ -62,10 +62,11 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Geologica:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geologica:wght@400;500;600;700&display=swap"></noscript>
-  <script src="gate.js?v=1"></script>
-  <link rel="stylesheet" href="styles.css?v=2">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Geologica:wght@700;800&family=Onest:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Geologica:wght@700;800&family=Onest:wght@400;500;600;700&display=swap"></noscript>
+  <link rel="stylesheet" href="styles.css?v=3">
+  <script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/" } }</script>
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
   <a class="skip" href="#catalog" data-i18n="skip">Перейти к каталогу</a>
@@ -158,191 +159,22 @@
   <main id="top">
     <!-- ========== Первый экран ========== -->
     <section class="hero" aria-labelledby="heroTitle">
-      <div class="hero__light" aria-hidden="true"></div>
-      <div class="hero__grain" aria-hidden="true"></div>
-      <div class="hero__text">
-        <p class="hero__place" data-i18n="heroPlace">Автосалон электромобилей · Бокейхана, 27/5</p>
-        <h1 class="hero__title" id="heroTitle" data-i18n-html="heroTitle">Автомобили <em>нового времени</em></h1>
-        <p class="hero__lead" data-i18n="heroLead">Li Auto, Zeekr, Denza и&nbsp;другие электромобили и&nbsp;гибриды из&nbsp;Китая&nbsp;— в&nbsp;зале или под заказ. Покажем машину онлайн, проверим по&nbsp;приезде, оклеим плёнкой и&nbsp;настроим.</p>
-        <div class="hero__btns">
-          <a class="btn btn--accent" href="#catalog" data-i18n="ctaPick">Выбрать авто</a>
-          <a class="btn btn--ghost" href="#order" data-i18n="ctaOrder">Заказать из Китая</a>
-        </div>
+      <div class="hero__head">
+        <p class="hero__place up" style="--n:0" data-i18n="heroPlace">Автосалон электромобилей · Бокейхана, 27/5</p>
+        <h1 class="hero__title up" style="--n:1" id="heroTitle" data-i18n-html="heroTitle"><span>Заряжен.</span> <span>Тих.</span> <span>Ваш.</span></h1>
       </div>
-
-      <div class="stage" aria-hidden="true">
-        <div class="stage__floor"></div>
-        <svg class="stage__hex panels" viewBox="-46 -16 92 32"><path class="panels__glow" d="M-13.15 -13 L-12.05 -13 L-40.50 13 L-43.50 13ZM-6.85 -13 L-5.75 -13 L-19.50 13 L-22.50 13ZM-0.55 -13 L0.55 -13 L1.50 13 L-1.50 13ZM5.75 -13 L6.85 -13 L22.50 13 L19.50 13ZM12.05 -13 L13.15 -13 L43.50 13 L40.50 13Z"/><path class="panels__lit" d="M-13.15 -13 L-12.05 -13 L-40.50 13 L-43.50 13ZM-6.85 -13 L-5.75 -13 L-19.50 13 L-22.50 13ZM-0.55 -13 L0.55 -13 L1.50 13 L-1.50 13ZM5.75 -13 L6.85 -13 L22.50 13 L19.50 13ZM12.05 -13 L13.15 -13 L43.50 13 L40.50 13Z"/></svg>
-        <div class="stage__car" id="heroCar">
-          <div class="stage__go" id="heroGo">
-          <div class="stage__shadow"></div>
-          <svg class="hcar" viewBox="0 0 420 170">
-            <defs>
-              <symbol id="sTire" viewBox="-30 -30 60 60">
-                <circle r="29" fill="#07090c"/>
-                <circle r="27.8" fill="none" stroke="#20262e" stroke-width="1.4"/>
-                <path d="M-24.71 -9.00A26.3 26.3 0 0 1 24.71 -9.00" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="2"/>
-                <circle r="22" fill="#12161b"/>
-                <circle r="18" fill="#4b535d"/>
-                <circle r="15.6" fill="none" stroke="#2b3138" stroke-width="2.2" stroke-dasharray="1.1 2.4"/>
-                <circle r="18" fill="none" stroke="#6b747f" stroke-width=".6"/>
-                <circle r="13" fill="none" stroke="#262c34" stroke-width="4"/>
-              </symbol>
-              <symbol id="sSpokes" viewBox="-30 -30 60 60">
-                <path d="M0.51 -6.12L-0.43 -20.92L-5.00 -20.32L-2.07 -5.78Z M2.07 -5.78L5.00 -20.32L0.43 -20.92L-0.51 -6.12Z M5.98 -1.41L19.76 -6.88L17.78 -11.03L4.86 -3.76Z M6.14 0.18L20.87 -1.53L20.03 -6.05L5.66 -2.37Z M3.19 5.25L12.65 16.67L15.99 13.50L5.07 3.46Z M1.72 5.89L7.90 19.38L11.95 17.18L4.01 4.65Z M-4.01 4.65L-11.95 17.18L-7.90 19.38L-1.72 5.89Z M-5.07 3.46L-15.99 13.50L-12.65 16.67L-3.19 5.25Z M-5.66 -2.37L-20.03 -6.05L-20.87 -1.53L-6.14 0.18Z M-4.86 -3.76L-17.78 -11.03L-19.76 -6.88L-5.98 -1.41Z" fill="#c2cbd5" stroke="#4d5661" stroke-width=".5" stroke-linejoin="round"/>
-                <path d="M-0.91 -6.94L-2.56 -19.43 M0.91 -6.94L2.56 -19.43 M6.32 -3.01L17.69 -8.44 M6.88 -1.28L19.27 -3.57 M4.82 5.08L13.49 14.22 M3.34 6.15L9.35 17.22 M-3.34 6.15L-9.35 17.22 M-4.82 5.08L-13.49 14.22 M-6.88 -1.28L-19.27 -3.57 M-6.32 -3.01L-17.69 -8.44" stroke="#f1f4f7" stroke-opacity=".7" stroke-width=".6" stroke-linecap="round"/>
-                <circle r="21.4" fill="none" stroke="#d9e0e8" stroke-width="1.7"/>
-                <circle r="20.3" fill="none" stroke="#3a424b" stroke-width=".6"/>
-                <circle r="5.4" fill="#9aa5b1" stroke="#2a3038" stroke-width=".7"/>
-                <circle r="2.5" fill="#2a3038"/><circle cx="2.29" cy="-3.16" r=".75" fill="#e3e8ee"/><circle cx="3.71" cy="1.21" r=".75" fill="#e3e8ee"/><circle cx="0.00" cy="3.90" r=".75" fill="#e3e8ee"/><circle cx="-3.71" cy="1.21" r=".75" fill="#e3e8ee"/><circle cx="-2.29" cy="-3.16" r=".75" fill="#e3e8ee"/>
-              </symbol>
-              <linearGradient id="hBody" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0" stop-color="#ffffff"/>
-                <stop offset=".22" stop-color="#f2f1ed"/>
-                <stop offset=".55" stop-color="#c9ccce"/>
-                <stop offset=".82" stop-color="#5f656b"/>
-                <stop offset="1" stop-color="#1b1e21"/>
-              </linearGradient>
-              <linearGradient id="hGlass" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0" stop-color="#3b4f68"/>
-                <stop offset=".45" stop-color="#0c1118"/>
-                <stop offset="1" stop-color="#1b2a3d"/>
-              </linearGradient>
-              <linearGradient id="hKnife" x1="0" y1="0" x2="1" y2="0">
-                <stop offset="0" stop-color="#fff" stop-opacity="0"/>
-                <stop offset=".6" stop-color="#ffffff" stop-opacity=".55"/>
-                <stop offset="1" stop-color="#fff" stop-opacity=".1"/>
-              </linearGradient>
-              <radialGradient id="hHaunch" cx=".5" cy=".5" r=".5">
-                <stop offset="0" stop-color="#ffffff" stop-opacity=".5"/>
-                <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
-              </radialGradient>
-              <linearGradient id="hShine" x1="0" y1="0" x2="1" y2="0">
-                <stop offset="0" stop-color="#fff" stop-opacity="0"/>
-                <stop offset=".5" stop-color="#fff" stop-opacity=".5"/>
-                <stop offset="1" stop-color="#fff" stop-opacity="0"/>
-              </linearGradient>
-              <radialGradient id="hLamp">
-                <stop offset="0" stop-color="#fff"/>
-                <stop offset=".4" stop-color="#cfe6ff"/>
-                <stop offset="1" stop-color="#7fb8ff" stop-opacity="0"/>
-              </radialGradient>
-              <linearGradient id="hHood" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0" stop-color="#fff" stop-opacity=".55"/>
-                <stop offset="1" stop-color="#fff" stop-opacity="0"/>
-              </linearGradient>
-              <linearGradient id="hWheelLight" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0" stop-color="#fff" stop-opacity=".28"/>
-                <stop offset=".45" stop-color="#fff" stop-opacity="0"/>
-                <stop offset="1" stop-color="#000" stop-opacity=".42"/>
-              </linearGradient>
-              <linearGradient id="hFloor" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0" stop-color="#c9c3ff" stop-opacity="0"/>
-                <stop offset="1" stop-color="#c9c3ff" stop-opacity=".22"/>
-              </linearGradient>
-              <filter id="hGlow" x="-40%" y="-300%" width="180%" height="700%"><feGaussianBlur stdDeviation="2.4"/></filter>
-              <clipPath id="hClip"><path id="hBodyPath" d="M14 132C11 128 10 122 11 117C12 111 16 106 24 102C36 90 68 78.2 111.4 78.7C112.6 78.6 113.4 78.8 114 79C138 66 158 55 182 50C200 47 232 47 250 48.5C280 52 310 58 334 62L372 64L398 60C402 59.6 404 61.5 403.4 64.5L401 74C404 86 406 100 406 116C406 126 404 132 400 136H369.6A37 37 0 0 0 298.4 136H122A35 35 0 0 0 54 136H20C17 136 15 134.4 14 132Z"/></clipPath>
-            </defs>
-            <ellipse class="hcar__shadow" cx="210" cy="160" rx="202" ry="8" fill="#000" opacity=".7"/>
-            <circle cx="88" cy="128" r="34.5" fill="#06080a"/><circle cx="334" cy="126" r="36.5" fill="#06080a"/>
-            <use href="#hBodyPath" fill="url(#hBody)"/>
-            <g clip-path="url(#hClip)">
-              <!-- блики: «плечо» над задним колесом и острая грань от переднего колеса к воздухозаборнику -->
-              <ellipse cx="318" cy="76" rx="52" ry="10" fill="url(#hHaunch)"/>
-              <path d="M126 123C170 115 220 106 262 101.5L263 104C221 109.5 172 118 128 126Z" fill="url(#hKnife)"/>
-              <path d="M26 103.2C38 91.6 68 79.6 113 79.9C86 83.6 52 95.4 29 107.4Z" fill="url(#hHood)"/>
-              <path d="M34 99C50 89.4 76 82.6 114 82.4" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="2.6" stroke-linecap="round"/>
-              <path d="M36 101.6C54 92.6 80 86 116 85.4" fill="none" stroke="#3d444b" stroke-opacity=".35" stroke-width="1"/>
-              <ellipse cx="90" cy="93" rx="36" ry="7.5" transform="rotate(-11 90 93)" fill="url(#hHaunch)"/>
-              <path d="M62 100C80 93.5 98 88.6 118 86.6" fill="none" stroke="#ffffff" stroke-opacity=".32" stroke-width="1"/>
-              <path d="M25.5 101.6C37.5 90 68 78.6 112 79" fill="none" stroke="#ffffff" stroke-opacity=".8" stroke-width="1.1"/>
-              <path d="M300 92C322 85.6 352 81.6 386 81" fill="none" stroke="#ffffff" stroke-opacity=".3" stroke-width="1"/>
-              <path d="M140 112C170 108 200 104.6 214 103.4" fill="none" stroke="#3d444b" stroke-opacity=".3" stroke-width="1"/>
-              <path d="M184 49.4C204 46.9 232 46.9 250 48.2" fill="none" stroke="#ffffff" stroke-opacity=".55" stroke-width="1"/>
-              <path d="M128 134.4H294" stroke="#9b8cff" stroke-opacity=".3" stroke-width=".8"/>
-              <path d="M16 117C120 111 262 105 406 101" fill="none" stroke="#fff" stroke-opacity=".06" stroke-width="9"/>
-              <rect x="0" y="118" width="420" height="22" fill="url(#hFloor)"/>
-            </g>
-            <path d="M54 131A34.5 34.5 0 0 1 122 131" fill="none" stroke="#c9c3ff" stroke-opacity=".45" stroke-width="1.2"/>
-            <path d="M298 131A36.5 36.5 0 0 1 370 131" fill="none" stroke="#c9c3ff" stroke-opacity=".45" stroke-width="1.2"/>
-            <!-- стёкла: сильно заваленное лобовое, короткая крыша -->
-            <path d="M115 80.5C138 68 158 57.5 181 52.6C200 50 228 50 246 51.5L266 66.5C232 70 192 74.5 158 79.8L140 81.6C130 82 121 81.8 115 80.5Z" fill="url(#hGlass)"/>
-            <path d="M205.5 64V58.6C205.5 55.4 208 53.6 211.6 53.6S217.6 55.4 217.6 58.6V64.6Z" fill="#1c242e"/>
-            <path d="M207 56.4C208.6 55 211 54.6 213.4 55" stroke="#3a4757" stroke-width=".8" fill="none"/>
-            <ellipse cx="168" cy="69" rx="2.4" ry="7" transform="rotate(-24 168 69)" fill="none" stroke="#1f2833" stroke-width="2"/>
-            <path d="M196 54.4C214 53 230 53 242 53.8" stroke="#fff" stroke-opacity=".1" stroke-width="2.6" stroke-linecap="round"/>
-            <path d="M140 81.8C182 76.2 226 70.8 266.5 66.6" fill="none" stroke="#0b0d11" stroke-width="1.8"/>
-            <path d="M140 83.2C182 77.6 226 72.2 266.5 68" fill="none" stroke="#e9eef2" stroke-opacity=".45" stroke-width=".7"/>
-            <path d="M234 51 249 69" stroke="#8d9399" stroke-width="4.5"/>
-            <path d="M128 76C146 66 162 59 180 55" fill="none" stroke="#fff" stroke-opacity=".2" stroke-width="2.2" stroke-linecap="round"/>
-            <!-- чёрная полоса крышки мотора до спойлера -->
-            <path d="M252 50.5C282 53.5 310 59.5 336 63.3L371 65.4" fill="none" stroke="#0c0f13" stroke-width="3"/>
-            <path d="M373 64.6 399 60.8" stroke="#3d444b" stroke-width="1.4"/>
-            <!-- зеркало -->
-            <path d="M141 81C142 76 148 73.5 155 74.5L157.5 81Z" fill="#dfe1e2"/>
-            <path d="M141.5 80.5 157 80.5" stroke="#2f353b" stroke-width="1.2"/>
-            <path d="M149.5 81.2v2.6" stroke="#2f353b" stroke-width="1.6"/>
-            <path d="M143 77.4C145.4 75.5 149.4 74.8 153.8 75.4" fill="none" stroke="#ffffff" stroke-opacity=".7" stroke-width=".8"/>
-            <!-- ручка двери под воздухозаборником, боковые габариты -->
-            <path d="M193 95.6h13" stroke="#2f353b" stroke-width="1.8" stroke-linecap="round"/>
-            <path d="M193 94.6h13" stroke="#ffffff" stroke-opacity=".35" stroke-width=".7" stroke-linecap="round"/>
-            <path d="M45 115.6h6" stroke="#ffad33" stroke-width="2.2" stroke-linecap="round"/>
-            <path d="M389 109.5h7" stroke="#c4101d" stroke-width="2.2" stroke-linecap="round"/>
-            <!-- стекло над мотором с рёбрами -->
-            <path d="M268 58.4C290 60.8 310 64 330 66.8L329 70.6C309 68.2 289 65.4 266.5 62.6Z" fill="#11161c"/>
-            <path d="M276 60.2 275 64.4M286 61.4 285 65.6M296 62.7 295 66.9M306 64 305 68.2M316 65.3 315 69.4" stroke="#39414b" stroke-width="1"/>
-            <!-- дверь, лючок -->
-            <path d="M132 83 135 132" stroke="#2f353b" stroke-width="1.2" stroke-opacity=".7"/>
-            <path d="M248.6 70C246.6 76 245.4 82 245.2 88.4" fill="none" stroke="#2f353b" stroke-width="1.2" stroke-opacity=".7"/>
-            <path d="M124.6 100C126 106 126.4 113 125.6 120" fill="none" stroke="#0b0d11" stroke-width="2.6" stroke-linecap="round"/>
-            <path d="M127.4 100.4C128.6 106 128.9 112.6 128.2 119.4" fill="none" stroke="#ffffff" stroke-opacity=".35" stroke-width=".7"/>
-            <circle cx="276" cy="83" r="4.2" fill="none" stroke="#2f353b" stroke-opacity=".55" stroke-width="1"/>
-            <!-- «клинок» бокового воздухозаборника -->
-            <path d="M214 88.5C236 86.8 252 88 267 91L285 111C287 114 285.5 117 282 119L272 123L262 103.5C250 97.5 234 93.5 216 92.3Z" fill="#090b0e"/>
-            <path d="M262 103.5 272 123" stroke="#2a3038" stroke-width="1.2"/>
-            <path d="M216 88.6C237 86.9 252.5 88.1 267.2 91.2L285.2 111.4" fill="none" stroke="#f4f6f8" stroke-opacity=".7" stroke-width="1.1"/>
-            <!-- передний воздухозаборник, сплиттер, порог, диффузор -->
-            <path d="M13 120.5C20 118.5 31 118.5 41 119.5L43 131C33 132.2 22 132.2 15.5 131Z" fill="#0b0d11"/>
-            <path d="M18 123.5h20M18 127h21" stroke="#2a3038" stroke-width="1"/>
-            <path d="M11 134C22 137.5 40 138.5 56 138" stroke="#0b0d11" stroke-width="3.4" stroke-linecap="round"/>
-            <path d="M124 138H297" stroke="#0b0d11" stroke-width="4.4" stroke-linecap="round"/>
-            <path d="M128 136.4H293" stroke="#4a525c" stroke-opacity=".7" stroke-width=".7"/>
-            <path d="M13 133.8C24 136.8 40 137.4 54 137" fill="none" stroke="#5b636d" stroke-opacity=".8" stroke-width=".8"/>
-            <path d="M371 135.5C385 135.5 397 133.5 404 128" stroke="#0b0d11" stroke-width="4" stroke-linecap="round"/>
-            <!-- фара: корпус есть всегда, свет включается после остановки -->
-            <path class="hcar__head" d="M14 110.5C18 104.5 26 101.4 35 99.6L60 93.2C62.2 92.7 63.4 94 62.2 95.6L58.8 99.2C50 101.4 40 103.6 31 105.8C24 107.6 18.5 109.8 15.2 112.6Z"/>
-            <path class="hcar__headoff" d="M19 107C26 103.2 34 101.2 43 99.3L58.5 95.3"/>
-            <circle cx="31" cy="104.2" r="2.3" fill="#0e1319" stroke="#8e9aa6" stroke-width=".7"/>
-            <circle cx="41" cy="102" r="2.1" fill="#0e1319" stroke="#8e9aa6" stroke-width=".7"/>
-            <path class="hcar__lampline" d="M19 107C26 103.2 34 101.2 43 99.3L58.5 95.3" stroke="#f4f9ff" stroke-width="1.8" stroke-linecap="round" fill="none"/>
-            <!-- задний фонарь -->
-            <path d="M380 77.5 401.5 82" stroke="#ff2b3b" stroke-width="4" stroke-linecap="round"/>
-            <path d="M380 77.5 401.5 82" stroke="#ff2b3b" stroke-width="11" stroke-linecap="round" opacity=".18"/>
-            <path d="M384 84.5 402.5 88.3" stroke="#d3101f" stroke-width="2" stroke-linecap="round"/>
-            <path d="M386.5 76.8 385.7 80.6M392 78 391.2 81.8M397.5 79.1 396.7 82.9" stroke="#8a0c16" stroke-width=".9"/>
-            <path d="M376 129.6V134.4M381 129V134M386 128.2V133.2" stroke="#2a3038" stroke-width="1.2"/>
-            <rect x="391" y="126.5" width="12" height="5" rx="2.5" fill="#1a1f26" stroke="#8e98a4" stroke-width=".8"/>
-            <g clip-path="url(#hClip)"><rect class="hcar__shine" x="-120" y="0" width="90" height="170" fill="url(#hShine)" transform="skewX(-18)"/></g>
-            <g class="hcar__lamp">
-              <path d="M19 107C26 103.2 34 101.2 43 99.3L58.5 95.3" stroke="#cfe6ff" stroke-width="6" stroke-linecap="round" fill="none" filter="url(#hGlow)"/>
-              <circle cx="31" cy="104.2" r="4" fill="#dcecff" filter="url(#hGlow)"/>
-              <circle cx="41" cy="102" r="3.8" fill="#dcecff" filter="url(#hGlow)"/>
-              <circle cx="31" cy="104.2" r="1.5" fill="#fff"/>
-              <circle cx="41" cy="102" r="1.4" fill="#fff"/>
-            </g>
-          </svg>
-          <div class="hwheel hwheel--f"><svg viewBox="-33 -33 66 66"><use href="#sTire" x="-33" y="-33" width="66" height="66"/><path d="M-15.2 -6.4A16.5 16.5 0 0 1 -6.4 -15.2" stroke="#9b8cff" stroke-width="5.5" fill="none" stroke-linecap="round"/></svg><div class="hcar__spin"><svg class="hcar__roll" viewBox="-33 -33 66 66"><use href="#sSpokes" x="-33" y="-33" width="66" height="66"/></svg></div><svg class="hwheel__light" viewBox="-33 -33 66 66"><circle r="21.6" fill="url(#hWheelLight)"/></svg></div>
-          <div class="hwheel hwheel--r"><svg viewBox="-35 -35 70 70"><use href="#sTire" x="-35" y="-35" width="70" height="70"/><path d="M-15.5 -6.6A16.8 16.8 0 0 1 -6.6 -15.5" stroke="#9b8cff" stroke-width="5.5" fill="none" stroke-linecap="round"/></svg><div class="hcar__spin"><svg class="hcar__roll" viewBox="-35 -35 70 70"><use href="#sSpokes" x="-35" y="-35" width="70" height="70"/></svg></div><svg class="hwheel__light" viewBox="-35 -35 70 70"><circle r="21.6" fill="url(#hWheelLight)"/></svg></div>
-          <div class="stage__beam"></div>
+      <div class="hero__deck">
+        <div class="ring" aria-hidden="true"><svg viewBox="0 0 200 200"><mask id="ringM" maskUnits="userSpaceOnUse" x="0" y="0" width="200" height="200"><circle class="ring__on" cx="100" cy="100" r="92" pathLength="100"/></mask><circle class="ring__bg" cx="100" cy="100" r="92" pathLength="100" stroke-dasharray="1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 25.9"/><g mask="url(#ringM)"><circle class="ring__seg" cx="100" cy="100" r="92" pathLength="100" stroke-dasharray="1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 .54 1.35 25.9"/></g></svg></div>
+        <div class="c3" data-move="turn" data-car='{"body": "gt", "color": "#5b45e0", "accent": "#9b8cff", "plate": "NEO MOTORS", "seats": "#d8d5e6", "yaw": 0.72, "exposure": 1.25}' aria-hidden="true"><img src="img/car.webp?v=1" width="1400" height="700" alt="" fetchpriority="high"></div>
+      </div>
+      <p class="hero__lead up" style="--n:2" data-i18n="heroLead">Li Auto, Zeekr, Denza и другие электромобили и гибриды из Китая. Покажем машину онлайн, проверим по приезде, оклеим плёнкой и настроим.</p>
+      <div class="hero__side">
+        <div class="hero__btns up" style="--n:3">
+            <a class="btn btn--accent" href="#catalog" data-i18n="ctaPick">Выбрать авто</a>
+            <a class="btn btn--ghost" href="#order" data-i18n="ctaOrder">Заказать из Китая</a>
           </div>
-        </div>
+        <a class="hero__rating up" style="--n:4" id="heroRating" href="#" target="_blank" rel="noopener"><span class="hero__score">5,0</span><span class="hero__stars" aria-hidden="true">★★★★★</span><span data-i18n="heroRating">54 оценки в 2ГИС</span></a>
       </div>
-
-      <a class="hero__rating" id="heroRating" href="#" target="_blank" rel="noopener">
-        <span class="hero__score">5,0</span>
-        <span class="hero__stars" aria-hidden="true">★★★★★</span>
-        <span data-i18n="heroRating">54 оценки в 2ГИС</span>
-      </a>
     </section>
 
     <!-- ========== Цифры салона (Instagram и 2ГИС) ========== -->
@@ -512,16 +344,11 @@
 
     <!-- ========== Оклейка и защита (по отзывам: матовая плёнка, бронеплёнка, полировка, шины) ========== -->
     <section class="section wrapc" id="wrap" aria-labelledby="wrapTitle">
-      <div class="wrap wrapc__grid">
-        <div class="wrapc__stage reveal" aria-hidden="true">
-          <div class="wrapc__light"></div>
-          <svg class="wrapc__car" id="wrapCar" viewBox="0 0 400 165" overflow="visible"><use href="#car-suv"/></svg>
-          <div class="wrapc__floor"></div>
-          <span class="wrapc__label" id="wrapLabel"></span>
-        </div>
+      <div class="wrap">
+        <h2 class="sec-title reveal" id="wrapTitle" data-i18n-html="wrapTitle">Плёнка, шины, настройка&nbsp;— <em>в&nbsp;одном месте</em></h2>
+        <div class="pass" style="margin-top: 12px"><div class="c3" data-move="pass" data-car='{"body": "gt", "color": "#e6eaef", "accent": "#9b8cff", "plate": "NEO MOTORS", "seats": "#d8d5e6", "yaw": 0.5, "exposure": 1.25}' id="wrapCar" aria-hidden="true"><img src="img/car2.webp?v=1" width="1400" height="700" alt="" loading="lazy"></div><span class="wrapc__label" id="wrapLabel" aria-hidden="true"></span></div>
         <div class="wrapc__text reveal">
-          <h2 class="sec-title" id="wrapTitle" data-i18n-html="wrapTitle">Плёнка, шины, настройка&nbsp;— <em>в&nbsp;одном месте</em></h2>
-          <p class="sec-lead" data-i18n="wrapLead">Покупатели пишут: машину прямо при салоне оклеили матовой плёнкой, защитили бронеплёнкой и подобрали шины. Примерьте цвет:</p>
+                    <p class="sec-lead" data-i18n="wrapLead">Покупатели пишут: машину прямо при салоне оклеили матовой плёнкой, защитили бронеплёнкой и подобрали шины. Примерьте цвет:</p>
           <div class="swatches" id="swatches" role="radiogroup" aria-label="Цвет плёнки" data-i18n-aria="wrapAria">
             <button type="button" class="sw" role="radio" aria-checked="true" data-film="ppf" data-color="#e6eaef" style="--sw:#e6eaef"><i></i><span data-i18n="fPpf">Бронеплёнка</span></button>
             <button type="button" class="sw" role="radio" aria-checked="false" data-film="matte" data-color="#26282d" style="--sw:#26282d"><i></i><span data-i18n="fBlack">Чёрный мат</span></button>
@@ -535,7 +362,7 @@
             <li data-i18n="wr3">Подбор и установка шин, аксессуары</li>
           </ul>
           <a class="btn btn--accent wa-link" href="#" target="_blank" rel="noopener" data-wa="wrap" data-i18n="wrapSend">Узнать цену оклейки</a>
-          <p class="order__note" data-i18n="wrapNote">Рисунок для примера: цвета плёнки, сроки и цены уточняйте у менеджера.</p>
+          <p class="order__note" data-i18n="wrapNote">Модель для примера: цвета плёнки, сроки и цены уточняйте у менеджера.</p>
         </div>
       </div>
     </section>
@@ -579,223 +406,12 @@
 
     <!-- ========== Вручение с бантом + подарки (по фото зала в 2ГИС и отзывам покупателей) ========== -->
     <section class="section gift" id="gift" aria-labelledby="giftTitle">
-      <div class="wrap gift__grid">
-        <div class="gift__text reveal">
-          <h2 class="sec-title" id="giftTitle" data-i18n-html="giftTitle">Ключи&nbsp;— <em>под красным бантом</em></h2>
-          <p class="sec-lead" data-i18n="giftLead">Как на фото из их зала: машина ждёт выдачи под большим бантом, чистая и заряженная. Выдачи салон выкладывает в Instagram.</p>
-          <ul class="ticks">
-            <li data-i18n="giftT1">Проверка машины и полный пакет документов</li>
-            <li data-i18n="giftT2">Объясним все функции и останемся на связи после покупки</li>
-          </ul>
-        </div>
-        <div class="gift__stage" id="giftStage" aria-hidden="true">
-          <svg class="gift__hex panels" viewBox="-46 -16 92 32"><path class="panels__glow" d="M-13.15 -13 L-12.05 -13 L-40.50 13 L-43.50 13ZM-6.85 -13 L-5.75 -13 L-19.50 13 L-22.50 13ZM-0.55 -13 L0.55 -13 L1.50 13 L-1.50 13ZM5.75 -13 L6.85 -13 L22.50 13 L19.50 13ZM12.05 -13 L13.15 -13 L43.50 13 L40.50 13Z"/><path class="panels__lit" d="M-13.15 -13 L-12.05 -13 L-40.50 13 L-43.50 13ZM-6.85 -13 L-5.75 -13 L-19.50 13 L-22.50 13ZM-0.55 -13 L0.55 -13 L1.50 13 L-1.50 13ZM5.75 -13 L6.85 -13 L22.50 13 L19.50 13ZM12.05 -13 L13.15 -13 L43.50 13 L40.50 13Z"/></svg>
-          <div class="gift__light"></div>
-          <div class="gift__car">
-            <svg class="gift__svg" viewBox="0 0 440 196" overflow="visible">
-              <defs>
-                <linearGradient id="gfBody" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0" stop-color="#7b828c"/>
-                  <stop offset=".3" stop-color="#3a3f47"/>
-                  <stop offset=".58" stop-color="#1c1f24"/>
-                  <stop offset=".8" stop-color="#101216"/>
-                  <stop offset="1" stop-color="#060709"/>
-                </linearGradient>
-                <linearGradient id="gfSide" x1="0" y1="0" x2="1" y2="0">
-                  <stop offset="0" stop-color="#000" stop-opacity=".06"/>
-                  <stop offset=".35" stop-color="#fff" stop-opacity=".18"/>
-                  <stop offset=".7" stop-color="#000" stop-opacity="0"/>
-                  <stop offset="1" stop-color="#000" stop-opacity=".16"/>
-                </linearGradient>
-                <linearGradient id="gfGlass" x1="0" y1="0" x2="1" y2="1">
-                  <stop offset="0" stop-color="#3e4c5c"/>
-                  <stop offset=".4" stop-color="#0d1117"/>
-                  <stop offset="1" stop-color="#202b38"/>
-                </linearGradient>
-                <linearGradient id="gfRoof" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0" stop-color="#4a525c"/>
-                  <stop offset=".5" stop-color="#14181d"/>
-                  <stop offset="1" stop-color="#07090b"/>
-                </linearGradient>
-                <linearGradient id="gfShine" x1="0" y1="0" x2="1" y2="0">
-                  <stop offset="0" stop-color="#fff" stop-opacity="0"/>
-                  <stop offset=".5" stop-color="#fff" stop-opacity=".55"/>
-                  <stop offset="1" stop-color="#fff" stop-opacity="0"/>
-                </linearGradient>
-                <linearGradient id="gfBand" x1="0" y1="0" x2="1" y2="0">
-                  <stop offset="0" stop-color="#8f120c"/>
-                  <stop offset=".22" stop-color="#d42a22"/>
-                  <stop offset=".5" stop-color="#ff5d50"/>
-                  <stop offset=".78" stop-color="#d42a22"/>
-                  <stop offset="1" stop-color="#8f120c"/>
-                </linearGradient>
-                <linearGradient id="gfBow" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0" stop-color="#ff7466"/>
-                  <stop offset=".32" stop-color="#ea352d"/>
-                  <stop offset=".72" stop-color="#b8170f"/>
-                  <stop offset="1" stop-color="#7c0b06"/>
-                </linearGradient>
-                <linearGradient id="gfBowIn" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0" stop-color="#6e0904"/>
-                  <stop offset="1" stop-color="#b3170f"/>
-                </linearGradient>
-                <linearGradient id="gfTail" x1="0" y1="0" x2="1" y2="0">
-                  <stop offset="0" stop-color="#9a130c"/>
-                  <stop offset=".45" stop-color="#f2463b"/>
-                  <stop offset=".6" stop-color="#d32a22"/>
-                  <stop offset="1" stop-color="#7f0c07"/>
-                </linearGradient>
-                <radialGradient id="gfKnot" cx=".4" cy=".35" r=".7">
-                  <stop offset="0" stop-color="#ff6a5d"/>
-                  <stop offset=".6" stop-color="#cf241c"/>
-                  <stop offset="1" stop-color="#860d08"/>
-                </radialGradient>
-                <radialGradient id="gfFloor" cx=".5" cy=".5" r=".5">
-                  <stop offset="0" stop-color="#000" stop-opacity=".75"/>
-                  <stop offset=".6" stop-color="#000" stop-opacity=".35"/>
-                  <stop offset="1" stop-color="#000" stop-opacity="0"/>
-                </radialGradient>
-                <filter id="gfSoft" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="3"/></filter>
-                <filter id="gfGlowR" x="-20%" y="-300%" width="140%" height="700%"><feGaussianBlur stdDeviation="2.2"/></filter>
-                <clipPath id="gfClip"><path id="gfBodyPath" d="M30 152C23 150 19.5 144 18.5 136L17.5 121C17.5 110 21 103.5 31 100.5C62 94 108 90.5 150 88.6C168 76 186 63.5 206 57.2C232 52 302 51.6 352 54.6C376 56.4 394 60.6 404 66C410.5 70 413.5 78 414.5 88L416.5 120C416.5 136 414 146 406 152H377A39 39 0 0 0 299 152H139A39 39 0 0 0 61 152Z"/></clipPath>
-              </defs>
-
-              <!-- тень на полу -->
-              <ellipse cx="218" cy="186" rx="206" ry="9" fill="url(#gfFloor)"/>
-              <ellipse cx="100" cy="186.5" rx="34" ry="3.4" fill="#000" opacity=".8"/>
-              <ellipse cx="338" cy="186.5" rx="34" ry="3.4" fill="#000" opacity=".8"/>
-              <!-- колёсные ниши -->
-              <circle cx="100" cy="151" r="37" fill="#06080a"/>
-              <circle cx="338" cy="151" r="37" fill="#06080a"/>
-
-              <!-- кузов: чёрный глянец, как машины с бантом на их фото -->
-              <use href="#gfBodyPath" fill="url(#gfBody)"/>
-              <g clip-path="url(#gfClip)">
-                <rect x="0" y="0" width="440" height="196" fill="url(#gfSide)"/>
-                <!-- плечевая линия: светлая грань и тень под ней -->
-                <path d="M34 109C120 100 280 95.5 412 93.5" fill="none" stroke="#fff" stroke-width="2" stroke-opacity=".6"/>
-                <path d="M34 111.6C120 102.6 280 98 412 96" fill="none" stroke="#7d858f" stroke-width="1.2" stroke-opacity=".45"/>
-                <!-- нижняя скульптурная грань дверей -->
-                <path d="M146 131C200 127 260 124.5 300 124" fill="none" stroke="#fff" stroke-width="1.2" stroke-opacity=".35"/>
-                <path d="M146 133C200 129 260 126.5 300 126" fill="none" stroke="#5e656e" stroke-width="1" stroke-opacity=".4"/>
-                <!-- блик капота -->
-                <path d="M31 100.5C62 94 108 90.6 150 88.6L148 91.6C106 93.6 62 97.4 33 103.4Z" fill="#fff" opacity=".4"/>
-                <!-- отражение пола снизу -->
-                <rect x="0" y="140" width="440" height="20" fill="#2a1513" opacity=".28"/>
-                <!-- проходящий блик (анимация после вручения) -->
-                <rect class="gift__shine" x="-160" y="0" width="110" height="196" fill="url(#gfShine)" transform="skewX(-16)"/>
-              </g>
-              <!-- хромированные кромки арок -->
-              <path d="M61 152A39 39 0 0 1 139 152" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="1.2"/>
-              <path d="M299 152A39 39 0 0 1 377 152" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="1.2"/>
-
-              <!-- чёрная «парящая» крыша -->
-              <path d="M206 57.2C232 52 302 51.6 352 54.6C376 56.4 394 60.6 404 66L396 74C383 67.4 366 62.8 348 61.6C300 59.2 238 59.4 211 63.4Z" fill="url(#gfRoof)"/>
-              <path d="M210 56.6C236 52.4 300 52.2 350 55.2" fill="none" stroke="#9aa4ae" stroke-opacity=".55" stroke-width="1"/>
-              <!-- стёкла -->
-              <path d="M163 90C178.5 78 194.5 68 211 63.4C238 59.4 300 59.2 348 61.6C366 62.8 383 67.4 396 74L398 84.6C322 86.6 238 88.4 163 90Z" fill="url(#gfGlass)"/>
-              <path d="M178 80C192 70 204 65.6 216 63.4L224 63L198 86L170 87Z" fill="#fff" opacity=".1"/>
-              <path d="M300 61L318 61.8L296 86L276 86.4Z" fill="#fff" opacity=".06"/>
-              <!-- стойки чёрным глянцем -->
-              <path d="M250 60.4L256 60.2L253 87.6L246.6 87.8Z" fill="#07090b"/>
-              <path d="M330 61.2L346 61.6C360 62.6 374 66 386 71.6L384 85L332 85.8Z" fill="#0a0c0f"/>
-              <path d="M346 64C360 65.4 372 68.6 381 73L380 82L349 82.6Z" fill="url(#gfGlass)" opacity=".9"/>
-              <!-- хромовая окантовка окон -->
-              <path d="M163 90C178.5 78 194.5 68 211 63.4C238 59.4 300 59.2 348 61.6C366 62.8 383 67.4 396 74L398 84.6C322 86.6 238 88.4 163 90Z" fill="none" stroke="#eef2f6" stroke-width="1.6" stroke-linejoin="round"/>
-              <!-- линии дверей -->
-              <path d="M163 91 C162 108 163 128 168 150" fill="none" stroke="#5c636c" stroke-opacity=".55" stroke-width="1"/>
-              <path d="M252 88 C251 108 251 130 252 151" fill="none" stroke="#5c636c" stroke-opacity=".55" stroke-width="1"/>
-              <path d="M332 86 C333 100 330 112 318 124" fill="none" stroke="#5c636c" stroke-opacity=".55" stroke-width="1"/>
-              <!-- утопленные ручки -->
-              <rect x="214" y="100" width="20" height="3.2" rx="1.6" fill="#7a828b"/>
-              <rect x="214" y="99.4" width="20" height="1.3" rx=".65" fill="#fff"/>
-              <rect x="296" y="98.6" width="20" height="3.2" rx="1.6" fill="#7a828b"/>
-              <rect x="296" y="98" width="20" height="1.3" rx=".65" fill="#fff"/>
-              <!-- зеркало -->
-              <path d="M158 92.4C158 85.6 165 82.4 176 83.2L178.6 92.4Z" fill="#0b0d10"/>
-              <path d="M161 86.4C164 84.4 169 83.6 174.6 84" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width=".8"/>
-              <!-- порог: чёрный глянец с хромом -->
-              <path d="M139 147H299V152H139Z" fill="#0c0e11"/>
-              <path d="M141 147.6H297" stroke="#d9dee4" stroke-opacity=".8" stroke-width=".8"/>
-              <!-- передний бампер: воздухозаборник и хром -->
-              <path d="M18.6 124C26 122.6 36 123 46 125L44 139C34 139.6 25 139 19.6 137Z" fill="#0a0c0f"/>
-              <path d="M20 128.5H44M20.4 133H43.4" stroke="#3a4048" stroke-width="1"/>
-              <path d="M19 140.4C28 141.6 42 142 58 141.2" fill="none" stroke="#d9dee4" stroke-opacity=".75" stroke-width="1.1"/>
-              <!-- фара: тонкая светодиодная полоса -->
-              <path d="M22 109.4C34 105 52 102 72 99.6L70 104.2C52 106.4 36 109.2 24.4 113Z" fill="#11161c" stroke="#aab3bd" stroke-width=".8"/>
-              <path d="M26 109.6C38 105.8 54 103.2 70 101.4" fill="none" stroke="#f4f9ff" stroke-width="1.6" stroke-linecap="round"/>
-              <path d="M26 109.6C38 105.8 54 103.2 70 101.4" fill="none" stroke="#cfe6ff" stroke-width="5" stroke-linecap="round" opacity=".45" filter="url(#gfGlowR)"/>
-              <!-- задний фонарь -->
-              <path d="M398 89.6L415 91.2" stroke="#ff2b3b" stroke-width="3.2" stroke-linecap="round"/>
-              <path d="M398 89.6L415 91.2" stroke="#ff2b3b" stroke-width="9" stroke-linecap="round" opacity=".3" filter="url(#gfGlowR)"/>
-              <path d="M386 146C398 146 408 144 413 138" fill="none" stroke="#0c0e11" stroke-width="3.6" stroke-linecap="round"/>
-              <!-- колёса — те же диски, что у машины на первом экране -->
-              <use href="#sTire" x="62" y="113" width="76" height="76"/>
-              <use href="#sSpokes" x="62" y="113" width="76" height="76"/>
-              <path d="M81.8 143.2A20.4 20.4 0 0 1 92.2 132.8" stroke="#ff3340" stroke-width="5.8" fill="none" stroke-linecap="round"/>
-              <use href="#sTire" x="300" y="113" width="76" height="76"/>
-              <use href="#sSpokes" x="300" y="113" width="76" height="76"/>
-              <path d="M319.8 143.2A20.4 20.4 0 0 1 330.2 132.8" stroke="#ff3340" stroke-width="5.8" fill="none" stroke-linecap="round"/>
-
-              <!-- лента: обнимает кузов точно по силуэту -->
-              <g clip-path="url(#gfClip)">
-                <g class="gift__band">
-                  <rect x="226" y="40" width="20" height="130" fill="url(#gfBand)"/>
-                  <path d="M226 40V170M246 40V170" stroke="#5e0804" stroke-opacity=".5" stroke-width="1"/>
-                  <path d="M233 40V170" stroke="#fff" stroke-opacity=".28" stroke-width="2"/>
-                  <!-- на стекле лента темнее: под ней тёмное стекло -->
-                  <path d="M226 60H246V88H226Z" fill="#000" opacity=".16"/>
-                </g>
-              </g>
-
-              <!-- бант -->
-              <g class="gift__bowwrap" transform="translate(236 50) scale(1.12)">
-                <ellipse class="gift__bowshadow" cx="0" cy="6" rx="56" ry="6" fill="#000" opacity=".35" filter="url(#gfSoft)"/>
-                <!-- хвосты -->
-                <g class="gift__tail gift__tail--l">
-                  <path d="M-3 4C-12 18 -22 34 -34 56L-24 52L-20 65C-12 46 -3 26 6 6Z" fill="url(#gfTail)"/>
-                  <path d="M-4 10C-12 24 -19 38 -26 52" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="1.4" stroke-linecap="round"/>
-                </g>
-                <g class="gift__tail gift__tail--r">
-                  <path d="M3 4C11 20 20 38 29 60L19.6 55L14.6 67C9 46 2 26 -6 6Z" fill="url(#gfTail)"/>
-                  <path d="M6 12C12 26 17 40 22 54" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="1.4" stroke-linecap="round"/>
-                </g>
-                <!-- большие задние петли -->
-                <g class="gift__loop gift__loop--l">
-                  <path d="M-4 -1C-20 -30 -64 -46 -78 -25C-87 -10 -66 7 -4 5Z" fill="url(#gfBow)"/>
-                  <path d="M-10 -1C-26 -20 -54 -30 -66 -21C-58 -13 -38 -5 -10 3Z" fill="url(#gfBowIn)"/>
-                  <path d="M-16 -13C-32 -29 -58 -36 -71 -26" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="3" stroke-linecap="round"/>
-                  <path d="M-66 -6C-48 0 -26 3 -6 4" fill="none" stroke="#5c0703" stroke-opacity=".45" stroke-width="1.2"/>
-                </g>
-                <g class="gift__loop gift__loop--r">
-                  <path d="M4 -1C20 -30 64 -44 78 -23C86 -8 64 7 4 5Z" fill="url(#gfBow)"/>
-                  <path d="M10 -1C26 -20 54 -28 65 -19C57 -12 38 -5 10 3Z" fill="url(#gfBowIn)"/>
-                  <path d="M18 -14C34 -28 56 -33 68 -25" fill="none" stroke="#fff" stroke-opacity=".38" stroke-width="3" stroke-linecap="round"/>
-                </g>
-                <!-- передние петли поменьше, торчат вверх: бант пышный -->
-                <g class="gift__loop gift__loop--fl">
-                  <path d="M-3 -4C-9 -34 -34 -56 -47 -44C-57 -34 -36 -12 -3 -1Z" fill="url(#gfBow)"/>
-                  <path d="M-8 -6C-14 -26 -30 -40 -40 -38C-36 -28 -22 -14 -7 -2Z" fill="url(#gfBowIn)" opacity=".85"/>
-                  <path d="M-12 -18C-18 -34 -32 -46 -42 -44" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2.4" stroke-linecap="round"/>
-                </g>
-                <g class="gift__loop gift__loop--fr">
-                  <path d="M3 -4C9 -34 34 -55 47 -43C57 -33 36 -12 3 -1Z" fill="url(#gfBow)"/>
-                  <path d="M8 -6C14 -26 30 -39 40 -37C36 -27 22 -14 7 -2Z" fill="url(#gfBowIn)" opacity=".85"/>
-                  <path d="M13 -20C19 -34 31 -44 40 -42" fill="none" stroke="#fff" stroke-opacity=".42" stroke-width="2.4" stroke-linecap="round"/>
-                </g>
-                <!-- узел со складками -->
-                <g class="gift__knot">
-                  <rect x="-12" y="-11" width="24" height="20" rx="8" fill="url(#gfKnot)"/>
-                  <path d="M-6 -9C-8 -3 -8 3 -6 8M5 -9C7 -3 7 3 5 8" fill="none" stroke="#6a0703" stroke-opacity=".55" stroke-width="1.2" stroke-linecap="round"/>
-                  <path d="M-7 -8C-3 -10 3 -10 7 -8" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.6" stroke-linecap="round"/>
-                </g>
-              </g>
-            </svg>
-          </div>
-          <div class="gift__floor"></div>
-        </div>
-      </div>
       <div class="wrap">
+        <div class="sec-head reveal">
+          <h2 class="sec-title" id="giftTitle" data-i18n-html="giftTitle">Забрали ключи&nbsp;— <em>и сразу в дорогу</em></h2>
+          <p class="sec-lead" data-i18n="giftLead">Отдаём машину чистой и заряженной. Шины, SIM-карта, сервис и зарядка&nbsp;— всё в одном месте.</p>
+        </div>
+        
         <ul class="gifts__list">
           <li class="gift-card reveal"><span class="gift__ic"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 20h32v8H8zM11 28h26v13H11zM24 20v21M24 20c-3-6-11-9-12-4s7 4 12 4c5 0 13 1 12-4s-9-2-12 4"/></svg></span><h3 data-i18n="g1">Скидка и подарки</h3><p data-i18n="g1t">Покупатели пишут о хорошей скидке и подарках к машине.</p></li>
           <li class="gift-card reveal"><span class="gift__ic"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="16"/><circle cx="24" cy="24" r="6.5"/><path d="M24 8v5M24 35v5M8 24h5M35 24h5M12.7 12.7l3.5 3.5M31.8 31.8l3.5 3.5M12.7 35.3l3.5-3.5M31.8 16.2l3.5-3.5"/></svg></span><h3 data-i18n="g2">Шины и шиномонтаж</h3><p data-i18n="g2t">Найдём нужные шины и сразу поставим — шиномонтаж при салоне.</p></li>
@@ -803,31 +419,6 @@
           <li class="gift-card reveal"><span class="gift__ic"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M26 6 12 27h11l-2 15 15-22H25z"/></svg></span><h3 data-i18n="g4">Сервис и зарядка</h3><p data-i18n="g4t">Ремонт электромобилей и гибридов, запчасти, аксессуары и зарядные станции для дома.</p></li>
         </ul>
         <p class="gifts__note reveal" data-i18n="giftsNote">Подарки и скидка зависят от машины и текущей акции — уточняйте у менеджера.</p>
-      </div>
-    </section>
-
-    <section class="section honest" id="honest" aria-labelledby="honTitle">
-      <div class="wrap honest__grid">
-        <div class="honest__text reveal">
-          <p class="draft-note" data-i18n="draftNote">Черновик: пункты и суммы согласовать с салоном</p>
-          <h2 class="sec-title" id="honTitle" data-i18n-html="honTitle">Честно <em>о цене</em></h2>
-          <p class="sec-lead" data-i18n="honLead">Самая частая жалоба на автосалоны — неожиданные платежи при оформлении. Поэтому из чего складывается сумма, говорим до подписания договора.</p>
-          <ul class="promises">
-            <li><b data-i18n="hon1T">Цена в WhatsApp = цена в салоне</b><span data-i18n="hon1">То, что написал менеджер, не меняется, когда вы приехали.</span></li>
-            <li><b data-i18n="hon2T">Допы — только по желанию</b><span data-i18n="hon2">Плёнку, шины и аксессуары считаем отдельной строкой и только если вы их хотите.</span></li>
-            <li><b data-i18n="hon3T">Платёж — по условиям банка</b><span data-i18n="hon3">Калькулятор на сайте примерный: точную ставку и платёж показываем в документах банка.</span></li>
-          </ul>
-        </div>
-        <div class="receipt reveal">
-          <p class="receipt__title" data-i18n="rcT">Из чего складывается сумма</p>
-          <dl class="receipt__rows">
-            <div><dt data-i18n="rc1">Цена машины</dt><dd data-i18n="rc1v">как на сайте</dd></div>
-            <div><dt data-i18n="rc2">Плёнка и доп. опции</dt><dd><span class="blank" data-i18n="blank">впишет салон</span></dd></div>
-            <div><dt data-i18n="rc3">Оформление кредита</dt><dd><span class="blank" data-i18n="blank">впишет салон</span></dd></div>
-            <div><dt data-i18n="rc4">Постановка на учёт</dt><dd><span class="blank" data-i18n="blank">впишет салон</span></dd></div>
-          </dl>
-          <div class="receipt__total"><span data-i18n="rcTotal">Итого</span><b data-i18n="rcTotalV">называем до подписания договора</b></div>
-        </div>
       </div>
     </section>
 
@@ -1027,7 +618,8 @@
     <button type="button" class="lb__x" id="lbX" aria-label="Закрыть" data-i18n-aria="close"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
   </div>
   <script src="data.js?v=1" defer></script>
-  <script src="i18n.js?v=2" defer></script>
-  <script src="script.js?v=2" defer></script>
+  <script src="i18n.js?v=3" defer></script>
+  <script src="script.js?v=3" defer></script>
+  <script type="module" src="car.js?v=3"></script>
 </body>
 </html>

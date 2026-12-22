@@ -125,125 +125,6 @@ em { font-style: normal; color: var(--accent); }
 @media (max-width: 359px) {
   .mbar .btn { font-size: 14px; gap: 6px; padding: 0 6px; } .logo__mark { display: none; } .logo__word { font-size: 12px; } }
 
-/* ---------- Первый экран ---------- */
-.hero {
-  position: relative; min-height: 100vh; min-height: 100svh;
-  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); align-items: center; gap: 24px;
-  padding: calc(var(--head-h) + 32px) var(--pad) 72px;
-  max-width: 1360px; margin-inline: auto;
-  isolation: isolate;
-}
-.hero__light {
-  position: absolute; z-index: -1; inset: 0 calc(50% - 50vw);
-  background:
-    radial-gradient(42% 60% at 68% 18%, rgba(222, 222, 255, .10), transparent 70%),
-    radial-gradient(60% 40% at 66% 88%, rgba(155, 140, 255, .12), transparent 70%),
-    linear-gradient(180deg, #0b0b0e 0%, #131318 60%, #0b0b0e 100%);
-}
-.hero__grain {
-  position: absolute; z-index: -1; inset: 0 calc(50% - 50vw); opacity: .05; pointer-events: none;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-}
-.hero__place { color: var(--ink-soft); font-size: 15px; letter-spacing: .02em; margin-bottom: 20px; }
-.hero__title { font: 700 clamp(36px, 4.4vw, 64px)/1.02 var(--font-d); letter-spacing: -0.035em; max-width: 15ch; }
-.hero__lead { margin-top: 22px; color: var(--ink-soft); font-size: clamp(17px, 1.4vw, 19px); max-width: 40ch; }
-.hero__btns { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
-.hero__text > * { opacity: 0; transform: translateY(14px); animation: rise .9s var(--ease) forwards; }
-.hero__text > :nth-child(2) { animation-delay: .08s; }
-.hero__text > :nth-child(3) { animation-delay: .16s; }
-.hero__text > :nth-child(4) { animation-delay: .24s; }
-@keyframes rise { to { opacity: 1; transform: none; } }
-
-.hero__rating {
-  position: absolute; left: var(--pad); bottom: 28px; display: flex; align-items: center; gap: 10px;
-  min-height: 44px; color: var(--ink-soft); font-size: 14px; text-decoration: none;
-  opacity: 0; animation: rise .9s .9s var(--ease) forwards;
-}
-.hero__score { font: 600 16px/1 var(--font-d); color: var(--ink); }
-.hero__stars { color: var(--accent); letter-spacing: 2px; font-size: 13px; }
-@media (hover: hover) { .hero__rating:hover { color: var(--ink); } }
-
-/* сцена с машиной */
-.stage { position: relative; aspect-ratio: 16 / 10; }
-.stage__floor {
-  position: absolute; left: -10%; right: -10%; bottom: 4%; height: 38%;
-  background: radial-gradient(50% 50% at 50% 30%, rgba(155, 140, 255, .14), transparent 70%);
-  border-radius: 50%;
-}
-.stage::before { /* луч софита сверху */
-  content: ""; position: absolute; left: 22%; right: 4%; top: -30%; bottom: 20%;
-  background: linear-gradient(180deg, rgba(214, 214, 255, .12), rgba(214, 214, 255, 0) 80%);
-  clip-path: polygon(40% 0, 60% 0, 100% 100%, 0 100%);
-  opacity: 0; animation: lightOn 1.2s .25s var(--ease) forwards;
-}
-@keyframes lightOn { to { opacity: 1; } }
-/* въезд: 4,4 с из-за правого края после загрузки страницы, мягкое торможение, в конце нос чуть «клюёт» */
-.stage { --drive: 4.4s; --drive-ease: cubic-bezier(.33, .42, .22, 1); }
-/* до загрузки страницы машина ждёт за правым краем экрана (уже нарисованная, чтобы старт был без рывка),
-   анимации стоят на паузе до класса is-ready (ставит script.js, он же считает --from) */
-.stage:not(.is-ready)::before, .stage:not(.is-ready) * { animation-play-state: paused !important; }
-.stage__car { position: absolute; left: 2%; right: -4%; bottom: 10%; will-change: transform; animation: driveIn var(--drive) .15s var(--drive-ease) both; }
-.hcar {
-  width: 100%; height: auto; overflow: visible;
-  transform-origin: 50% 85%; animation: settle 1s calc(var(--drive) - .25s) cubic-bezier(.37, 0, .25, 1) both;
-}
-/* отъезд при прокрутке: JS двигает обёртку .stage__go и крутит спицы .hcar__roll */
-.stage__go { position: relative; transform-origin: 80% 92%; will-change: transform; }
-.stage__shadow {
-  position: absolute; left: 4%; right: 3%; top: 58%; height: 52%;
-  background: radial-gradient(closest-side, rgba(0, 0, 0, .62), rgba(0, 0, 0, .32) 55%, transparent);
-}
-/* колёса — отдельные слои поверх кузова: крутятся без перерисовки машины */
-.hwheel { position: absolute; aspect-ratio: 1; }
-.hwheel--f { left: 13.095%; top: 55.882%; width: 15.714%; }
-.hwheel--r { left: 71.190%; top: 53.529%; width: 16.667%; }
-.hwheel svg, .hwheel .hcar__spin { position: absolute; inset: 0; width: 100%; height: 100%; display: block; overflow: visible; }
-.hcar__spin, .hcar__roll { will-change: transform; }
-@keyframes settle { 0% { transform: none; } 35% { transform: rotate(-.7deg); } 70% { transform: rotate(.15deg); } 100% { transform: none; } }
-.hcar__head { fill: #1a2129; stroke: #a9b4c0; stroke-width: 1.3; stroke-linejoin: round; }
-.hcar__headoff { fill: none; stroke: #6b7782; stroke-width: 1.8; stroke-linecap: round; }
-/* отражение на полу */
-.stage__car::after {
-  content: ""; position: absolute; inset: 88% 6% -30%;
-  background: radial-gradient(50% 40% at 50% 10%, rgba(170, 195, 225, .16), transparent 70%);
-}
-/* приезжает из-за правого края экрана и мягко тормозит */
-@keyframes driveIn { from { transform: translateX(var(--from, 100vw)); } to { transform: none; } }
-/* при обновлении страницы старая страница ещё секунду видна — прячем на ней машину, чтобы не мигала */
-.stage.is-leaving .stage__car { opacity: 0; }
-.hcar__spin { animation: spin var(--drive) .15s var(--drive-ease) both; }
-@keyframes spin { from { transform: rotate(900deg); } to { transform: rotate(0deg); } }
-/* фары уже на машине, а свет в них зажигается после остановки */
-.hcar__lamp, .hcar__lampline { opacity: 0; animation: lamp .6s calc(var(--drive) + .45s) ease-out forwards; }
-@keyframes lamp { 0% { opacity: 0; } 30% { opacity: 1; } 45% { opacity: .4; } 100% { opacity: 1; } }
-.stage__beam {
-  position: absolute; left: -38%; width: 46%; top: 44%; height: 34%;
-  background: linear-gradient(270deg, rgba(190, 220, 255, .35), rgba(190, 220, 255, 0));
-  clip-path: polygon(100% 38%, 100% 52%, 0 100%, 0 0);
-  transform-origin: right center;
-  opacity: 0; animation: beam .9s calc(var(--drive) + .55s) var(--ease) forwards;
-}
-@keyframes beam { from { opacity: 0; transform: scaleX(.6); } to { opacity: 1; transform: none; } }
-/* блик пробегает по кузову */
-.hcar__shine { animation: shine 7s calc(var(--drive) + 1.4s) var(--ease) infinite; }
-@keyframes shine { 0% { transform: skewX(-18deg) translateX(0); } 22%, 100% { transform: skewX(-18deg) translateX(620px); } }
-
-@media (max-width: 860px) {
-  .hero { grid-template-columns: minmax(0, 1fr); align-content: start; gap: 8px; padding-top: calc(var(--head-h) + 28px); padding-bottom: 88px; }
-  .hero__title { max-width: 16ch; }
-  .stage { margin-top: 8px; margin-right: -6%; }
-  .stage::before { top: 0; } /* луч софита начинается под кнопками, а не светит на «Продать своё» */
-  .hero__rating { bottom: 22px; }
-}
-@media (max-width: 520px) {
-  .hero__title { font-size: clamp(31px, 9.4vw, 40px); }
-  .hero__lead { font-size: 16px; margin-top: 16px; }
-  .hero__btns { margin-top: 26px; }
-  .hero__btns .btn { flex: 1 1 auto; padding: 0 18px; }
-  .stage { margin-right: -2%; }
-  .stage__car { left: 0; right: 2%; }
-}
-
 /* ---------- Общие разделы ---------- */
 .section { padding-block: var(--sec); position: relative; }
 .sec-head { max-width: 760px; margin-bottom: clamp(28px, 4vw, 44px); }
@@ -1085,3 +966,75 @@ body.is-locked .cmpbar { opacity: 0; visibility: hidden; pointer-events: none; }
   .wrapc__car.is-shine { animation: none; }
   .ev__bar em { transition: none; }
 }
+
+/* ---------- 3D-машина: canvas лежит точно поверх запасной картинки ---------- */
+.c3 { position: relative; aspect-ratio: 2 / 1; touch-action: pan-y; cursor: grab; will-change: transform; user-select: none; -webkit-user-select: none; }
+.c3.is-drag { cursor: grabbing; }
+.js .c3:not(.is-on) { visibility: hidden; }
+.c3 img, .c3 canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; pointer-events: none; }
+.c3.is-3d img { opacity: 0; }
+.pass { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); justify-items: center; }
+.pass .c3 { width: min(820px, 100%); }
+@media (max-width: 600px) { .pass .c3 { width: 112%; margin-inline: -6%; } }
+
+/* ---------- Сочные кнопки: сразу проседают под пальцем и мягко отпружинивают ---------- */
+.btn, .chip, .lang__btn, .car__fav, .car__cmp, .modal__x, .gal__btn, .burger, .swap__card .btn { touch-action: manipulation; user-select: none; -webkit-user-select: none; }
+.btn { position: relative; transition: transform .38s cubic-bezier(.2, 1.5, .4, 1), background-color .18s var(--ease), border-color .18s var(--ease), color .18s var(--ease), box-shadow .25s var(--ease), filter .18s var(--ease); }
+.btn:active, .chip:active { transform: scale(.955); transition-duration: .07s; }
+.btn--accent:active { filter: brightness(.93) saturate(1.1); }
+.car__fav:active, .car__cmp:active, .gal__btn:active, .modal__x:active, .burger:active { transform: scale(.88); }
+@media (prefers-reduced-motion: reduce) { .btn, .chip { transition: none; } .btn:active, .chip:active { transform: none; } }
+
+/* ---------- Первый экран: общее ---------- */
+.hero { position: relative; isolation: isolate; min-height: 100vh; min-height: 100svh; padding: calc(var(--head-h) + 28px) var(--pad) 28px; overflow-x: clip; }
+.hero__title em { font-style: inherit; }
+.hero__btns { display: flex; flex-wrap: wrap; gap: 12px; }
+.hero__rating { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; font-size: 14px; text-decoration: none; }
+.hero__score { font: 700 17px/1 var(--font-t); }
+.hero__stars { letter-spacing: 2px; font-size: 13px; }
+.hero .up { opacity: 0; transform: translateY(16px); animation: rise .9s calc(var(--n, 0) * 80ms) var(--ease) forwards; }
+@keyframes rise { to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .hero .up { animation: none; opacity: 1; transform: none; } }
+@media (max-width: 520px) { .hero__btns .btn { flex: 1 1 auto; padding: 0 16px; } }
+@media (max-width: 400px) { .results__tools { flex-wrap: wrap; } .results__tools > * { flex: 1 1 auto; min-width: 150px; } }
+
+/* Neo Motors — «приборная панель»: широкая гарнитура, свечение, круглые формы */
+:root { --r: 28px; --bg: #08070f; --bg-2: #0c0a17; --surface: #131022; --surface-2: #1c1832; --font-d: 'Unbounded', system-ui, sans-serif; --font-t: 'Onest', system-ui, sans-serif; }
+.sec-title { font: 500 clamp(26px, 3.3vw, 46px)/1.14 var(--font-d); letter-spacing: -.04em; }
+.btn--accent { background: linear-gradient(135deg, #c3b8ff, #8a76ff 55%, #6f58f5); color: #0e0b24; box-shadow: 0 0 0 1px rgba(200, 190, 255, .5), 0 12px 38px -8px rgba(125, 103, 255, .85), inset 0 1px 0 rgba(255,255,255,.75); }
+.btn--accent:active { box-shadow: 0 0 0 3px rgba(155, 140, 255, .45), 0 0 34px rgba(125, 103, 255, .9), inset 0 2px 6px rgba(30, 10, 120, .45); }
+@media (hover: hover) { .btn--accent:hover { background: linear-gradient(135deg, #d4ccff, #9c8bff 55%, #7f69ff); } }
+.hero { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: auto minmax(0, 1fr) auto; background: radial-gradient(52% 46% at 50% 56%, rgba(112, 86, 255, .36), transparent 72%), linear-gradient(180deg, #0a0815, #110c26 62%, #08070f); padding-inline: max(var(--pad), calc(50vw - 640px)); }
+.hero__head { grid-column: 1 / -1; text-align: center; }
+.hero__place { color: var(--ink-soft); font-size: 15px; }
+.hero__title { font: 700 clamp(34px, 7vw, 112px)/1 var(--font-d); letter-spacing: -.065em; margin-top: 12px; background: linear-gradient(180deg, #fff 18%, #a79aff 112%); -webkit-background-clip: text; background-clip: text; color: transparent; white-space: nowrap; }
+.hero__title em { color: inherit; }
+.hero__deck { grid-column: 1 / -1; position: relative; display: grid; place-items: center; min-height: 0; margin-top: -1.5vw; }
+.hero__deck .c3 { width: min(960px, 100%); }
+.ring { position: absolute; z-index: -1; left: 50%; top: 50%; width: min(560px, 58svh, 112vw); aspect-ratio: 1; transform: translate(-50%, -46%); }
+.ring svg { width: 100%; height: 100%; transform: rotate(135deg); overflow: visible; }
+.ring circle { fill: none; stroke-width: 4; stroke-linecap: butt; }
+.ring__bg { stroke: rgba(155, 140, 255, .18); }
+.ring__seg { stroke: #a496ff; } .ring__on { stroke: #fff; stroke-width: 9 !important; stroke-dasharray: 75 100; stroke-dashoffset: 0; animation: charge 2.6s .5s cubic-bezier(.3, 0, .1, 1) both; }
+@keyframes charge { from { stroke-dashoffset: 75; } }
+@media (prefers-reduced-motion: reduce) { .ring__on { animation: none; } }
+.hero__lead { color: var(--ink-soft); max-width: 46ch; align-self: end; }
+.hero__side { display: grid; justify-items: end; gap: 4px; align-self: end; }
+.hero__rating { color: var(--ink-soft); } .hero__stars { color: var(--accent); }
+.wrapc .pass { margin-bottom: 8px; }
+.wrapc__label { position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); padding: 8px 16px; border-radius: 99px; background: rgba(28, 24, 50, .92); font-weight: 600; font-size: 14px; white-space: nowrap; }
+.wrapc__cols { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 24px 56px; align-items: start; margin-top: 24px; }
+@media (max-width: 860px) {
+  .hero { grid-template-columns: minmax(0, 1fr); padding-bottom: 20px; }
+  .hero__title { white-space: normal; font-size: clamp(42px, 13.4vw, 100px); }
+  .hero__title span { display: block; }
+  .ring { width: min(88vw, 560px); }
+  .hero__deck { margin-top: 0; } .hero__deck .c3 { width: 120%; margin-inline: -10%; }
+  .hero__side { justify-items: start; margin-top: 18px; } .hero__side .hero__btns { width: 100%; }
+  .wrapc__cols { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 600px) { .wrapc__label { position: static; transform: none; margin-top: 4px; } }
+@media (max-width: 400px) { .sec-title { font-size: 25px; } }
+/* в Unbounded нет казахских букв */
+html:lang(kk) { --font-d: 'Geologica', 'Onest', sans-serif; }
+html:lang(kk) .hero__title { letter-spacing: -.045em; }
