@@ -9,7 +9,8 @@
 window.RA_I18N = {
   kk: {
     skip: 'Каталогқа өту',
-    logoAria: 'Neo Motors — жоғарыға',
+    logoAria: 'NEO MOTORS — жоғарыға',
+    waAria: 'WhatsApp-қа жазу',
     navAria: 'Бөлімдер',
     navCatalog: 'Каталог',
     navOrder: 'Тапсырыспен',
