@@ -138,3 +138,23 @@
   .win__wave, .win__in, .win.is-open .win__in, .st__bg, .door__car, .door__ring, .st__c::after { transition: none; }
   .win.is-open .rise, .st__wait span { animation: none !important; }
 }
+
+/* ---------- третья карточка и окно «Экономия на топливе» ---------- */
+.doors { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.door { min-height: 300px; } .door__pic { height: 164px; } .door__ring { width: 150px; height: 150px; margin-left: -75px; }
+.door__fuel { display: grid; align-content: center; gap: 16px; }
+.door__fuel i { display: block; height: 26px; border-radius: 99px; background: linear-gradient(90deg, #8a8f98, #c5c9cf); transform-origin: 0 50%; }
+.door__fuel i + i { width: 20%; background: linear-gradient(90deg, #6e62e0, var(--w-accent)); }
+.fuel__out { display: grid; gap: 28px; min-width: 0; }
+.fuel__sum { display: grid; gap: 6px; margin: 0; } .fuel__sum span { color: var(--w-soft); }
+.fuel__sum strong { font: 700 clamp(34px, 5vw, 62px)/1.05 var(--w-font); letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+.fuel__out .ev__bar i { height: 18px; }
+#fuel .ev__inputs { margin-top: 0; max-width: none; } #fuel .ev__in { align-content: end; }
+@media (max-width: 960px) { .doors { grid-template-columns: repeat(2, minmax(0, 1fr)); } .door:first-child { grid-column: 1 / -1; } }
+@media (max-width: 760px) {
+  .door { min-height: 0; padding: 16px; } .door__pic { height: 112px; margin-top: 0; } .door:first-child .door__pic { height: 140px; }
+  .door__ring { width: 104px; height: 104px; margin-left: -52px; } .door__fuel { gap: 10px; } .door__fuel i { height: 18px; }
+  .door__t { font-size: 19px; } .door__p { font-size: 14px; line-height: 1.4; }
+}
+@media (max-width: 400px) { .door__t { font-size: 17px; } }
+.door__go { font-size: 15px; } .door__go svg { flex: none; }

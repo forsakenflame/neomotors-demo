@@ -116,35 +116,6 @@
   const watch = (el) => (io ? io.observe(el) : el.classList.add('is-in'));
   $$('.reveal').forEach(watch);
 
-  /* ---------- Цифры салона: числа с data-count досчитываются при появлении ---------- */
-  const factsEl = $('#facts');
-  if (factsEl) {
-    const nums = $$('.fact__num[data-count]', factsEl);
-    const lessMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const show = (el, v) => { el.textContent = String(Math.round(v)).replace(/\B(?=(\d{3})+(?!\d))/g, '\u00a0') + (el.hasAttribute('data-plus') ? '+' : '') + (el.dataset.suffix || ''); };
-    const runFacts = () => {
-      factsEl.classList.add('is-in');
-      if (lessMotion) return;
-      const t0 = performance.now(), dur = 1600;
-      const step = (now) => {
-        const k = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - k, 4);
-        nums.forEach((el) => show(el, Math.max(+el.dataset.count * e, el.dataset.count < 10 ? 1 : 0)));
-        if (k < 1) requestAnimationFrame(step);
-      };
-      nums.forEach((el) => show(el, el.dataset.count < 10 ? 1 : 0));
-      requestAnimationFrame(step);
-    };
-    if (io) new IntersectionObserver((en, obs) => { if (en[0].isIntersecting) { obs.disconnect(); runFacts(); } }, { threshold: 0.35 }).observe(factsEl);
-    else factsEl.classList.add('is-in');
-  }
-
-  /* ---------- Вручение: бант завязывается, когда машина видна ---------- */
-  const giftStage = $('#giftStage');
-  if (giftStage) {
-    if (io) new IntersectionObserver((en, obs) => { if (en[0].isIntersecting) { obs.disconnect(); giftStage.classList.add('is-tied'); } }, { threshold: 0.45 }).observe(giftStage);
-    else giftStage.classList.add('is-tied');
-  }
-
   /* ---------- Таблица: разбор CSV ---------- */
   const colKey = (h) => {
     const s = String(h || '').trim().toLowerCase().replace(/ё/g, 'е');
@@ -304,7 +275,7 @@
   /* ---------- Каталог ---------- */
   const carsEl = $('#cars');
   const moreBtn = $('#more');
-  const PAGE = 8;
+  const PAGE = matchMedia('(max-width: 760px)').matches ? 4 : 8;   // на телефоне карточки в один столбик, показываем меньше
   let fBody = 'all', fMax = Infinity, sortBy = 'new', shown = PAGE, fBrand = 'all', query = '', favOnly = false, evOnly = false;
   // список сравнения (до 3 машин) тоже хранится в браузере
   let cmp = [];
@@ -1218,7 +1189,7 @@
     $$('body > *').forEach((el) => { if (!el.classList.contains('win') && el.tagName !== 'SCRIPT') el.inert = true; });
     $('[data-wclose]', w).focus({ preventScroll: true });
     winTimer = setTimeout(() => w.classList.add('is-done'), reduced ? 0 : 700);   // после волны фон обычный: экран можно повернуть
-    if (id === 'wrap') studioStart(); else calcStart();
+    if (id === 'wrap') studioStart(); else if (id === 'credit') calcStart();
   };
   const hideWin = (fast) => {
     const w = winOpen; if (!w) return;
@@ -1244,7 +1215,7 @@
   };
   addEventListener('popstate', () => { const s = history.state; if (s && s.win) showWin(s.win); else hideWin(); });
   document.addEventListener('click', (e) => {
-    const a = e.target.closest('a[href="#wrap"], a[href="#credit"]');
+    const a = e.target.closest('a[href="#wrap"], a[href="#credit"], a[href="#fuel"]');
     if (a) { e.preventDefault(); e.stopPropagation(); setMenu(false); $('#cFor').hidden = true; openWin(a.getAttribute('href').slice(1), a.offsetParent ? a : null); return; }
     if (e.target.closest('[data-wclose]')) closeWin();
   }, true);
