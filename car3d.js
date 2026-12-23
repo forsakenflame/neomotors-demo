@@ -666,7 +666,7 @@ export async function createCar(host, { body = 'suv', color = '#4a4f55', roof = 
 
   await breath();
   /* состояние и кадры: рисуем только когда что-то меняется */
-  let cur = 0, aim = yaw, spin = 0, anim = null, raf = 0, last = 0, dead = false, drag = null, vel = 0;
+  let orb = 0, cur = 0, aim = yaw, spin = 0, anim = null, raf = 0, last = 0, dead = false, drag = null, vel = 0;
   const from = new THREE.Color(), to = new THREE.Color(color); let mTo = uni.uMatte.value, mFrom = mTo, cT = 1, cT0 = 0;
   const syncMirror = () => { mPaint.color.copy(uni.uPaint.value); const m = uni.uMatte.value; mPaint.roughness = mix(0.38, 0.62, m); mPaint.metalness = mix(0.4, 0.12, Math.max(m, smooth(0.15, 0.7, uni.uPaint.value.g))); mPaint.clearcoat = 1 - m; };
   let leanK = 0, leanS = 0, leanTo = 0, dive = 0;         // движение вслед за прокруткой: добавляется поверх остальных
@@ -693,6 +693,7 @@ export async function createCar(host, { body = 'suv', color = '#4a4f55', roof = 
     const dt = Math.min(0.05, (now - last) / 1000 || 0.016); last = now;
     let busy = false;
     if (anim) { const t = clamp((now - anim.t0) / anim.ms); anim.step(t); if (t < 1) busy = true; else anim = null; }
+    if (orb && !drag && !anim) { cur += orb * dt; busy = true; }
     if (!drag && Math.abs(vel) > 0.02) { cur += vel * dt; vel *= Math.exp(-4 * dt); busy = true; }
     if (cT < 1) { cT = clamp((now - cT0) / 450); const k = inOut(cT); uni.uPaint.value.lerpColors(from, to, k); uni.uMatte.value = mix(mFrom, mTo, k); syncMirror(); busy = true; }
     draw();
@@ -743,6 +744,12 @@ export async function createCar(host, { body = 'suv', color = '#4a4f55', roof = 
     // k — насколько машина повернулась (0…1) к углу a, metres — сколько проехала; без своей анимации, кадр в кадр с прокруткой
     follow(k, metres, a = 0) { cur = Math.atan2(Math.sin(cur), Math.cos(cur)); leanK = k; leanS = metres / WY; leanTo = a; if (!raf && !dead) draw(); },
     turnTo(a = aim, ms = 1400) { const c0 = cur; run(ms, (t) => { cur = mix(c0, a, inOut(t)); }); },
+    // для окна «Примерка»: диски, фары, медленное вращение, оборот вокруг себя, снимок
+    rims(hex) { alloy.color.set(hex); if (!raf && !dead) draw(); },
+    lamps(on) { lights(on ? 1 : 0); if (!raf && !dead) draw(); },
+    orbit(v) { orb = v; if (v) { last = performance.now(); wake(); } },
+    whirl(ms = 1500) { cur = Math.atan2(Math.sin(cur), Math.cos(cur)); const c0 = cur; run(ms, (t) => { cur = mix(c0, aim + Math.PI * 2, inOut(t)); }); },
+    snap() { draw(); return el; },
     paint(hex, f, instant) {
       from.copy(uni.uPaint.value); mFrom = uni.uMatte.value; to.set(hex); mTo = f === 'matte' ? 1 : 0; cT = 0;
       if (instant) { cT = 1; uni.uPaint.value.copy(to); uni.uMatte.value = mTo; syncMirror(); draw(); } else { last = cT0 = performance.now(); wake(); }
