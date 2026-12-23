@@ -329,7 +329,7 @@
   const BARS = 16;
   let slides = ['all'], cur = 0, lock = -1, settleT = 0, bMin = 0, bMax = 1, STEP = 5e5;
   const mln = (v) => (v / 1e6).toLocaleString('ru-RU', { maximumFractionDigits: 1 });
-  const bodyImg = (b, cls = '') => `<img class="${cls}" src="img/body-${b}.webp?v=2" alt="" width="1080" height="600" loading="lazy" decoding="async" draggable="false">`;
+  const bodyImg = (b, cls = '') => `<img class="${cls}" src="img/body-${b}.webp?v=3" alt="" width="1080" height="600" loading="lazy" decoding="async" draggable="false">`;
   const slideX = (i) => { const el = reel.children[i]; return el ? el.offsetLeft - (reel.clientWidth - el.offsetWidth) / 2 : 0; };
   // положение каждой машины зависит только от прокрутки: в центре крупная, по краям меньше и темнее
   const paintTrack = () => {
@@ -437,7 +437,7 @@
     tabsEl.style.setProperty('--n', slides.length);
     tabsEl.innerHTML = '<span class="show__thumb" aria-hidden="true"></span>' + slides.map((b) => `<button type="button" class="show__tab" data-body="${b}" aria-pressed="false">${b === 'all'
       ? '<svg class="show__ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.6" height="6.6" rx="1.8"/><rect x="13.4" y="4" width="6.6" height="6.6" rx="1.8"/><rect x="4" y="13.4" width="6.6" height="6.6" rx="1.8"/><rect x="13.4" y="13.4" width="6.6" height="6.6" rx="1.8"/></svg>'
-      : `<img class="show__ic show__ic--car" src="img/mini-${b}.webp?v=1" alt="" width="324" height="135" decoding="async" draggable="false">`}<span class="show__lbl">${esc(d[b])}</span><span class="show__n"></span></button>`).join('');
+      : `<img class="show__ic show__ic--car" src="img/mini-${b}.webp?v=2" alt="" width="324" height="135" decoding="async" draggable="false">`}<span class="show__lbl">${esc(d[b])}</span><span class="show__n"></span></button>`).join('');
     const prices = cars.map((c) => c.price).filter((p) => p > 0);
     bMin = Math.ceil((prices.length ? Math.min(...prices) : 5e6) / STEP) * STEP;
     bMax = Math.max(bMin + STEP * 4, Math.ceil((prices.length ? Math.max(...prices) : 25e6) / STEP) * STEP);
@@ -1199,7 +1199,7 @@
   cPrice.addEventListener('input', () => calc(false));
   cDown.addEventListener('input', () => calc(false));
 
-  const load3d = () => import('./car3d.js?v=3');   // тот же номер, что в car.js: модель грузится один раз
+  const load3d = () => import('./car3d.js?v=4');   // тот же номер, что в car.js: модель грузится один раз
 
   /* ---------- Окна на весь экран: «Примерка» (#wrap) и «Калькулятор» (#credit) ----------
      Открываются «волной» от нажатой кнопки. Кнопка «Назад» на телефоне закрывает окно, ссылка вида …/#wrap открывает его сразу. */

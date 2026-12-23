@@ -905,11 +905,13 @@ body.is-locked .cmpbar { opacity: 0; visibility: hidden; pointer-events: none; }
   .hero { grid-template-columns: minmax(0, 1fr); padding-bottom: 20px; }
   .hero__title { white-space: normal; font-size: clamp(42px, 13.4vw, 100px); }
   .hero__title span { display: block; }
-  .ring { width: min(88vw, 560px); }
-  .hero__deck { margin-top: 0; } .hero__deck .c3 { width: 120%; margin-inline: -10%; }
+  /* кольцо не заходит на заголовок и текст, даже если экран низкий */
+  .hero { --ring: min(88vw, 560px, 44svh); grid-template-rows: auto minmax(min-content, 1fr) auto; }
+  .ring { width: var(--ring); }
+  .hero__deck { margin-top: 0; min-height: calc(var(--ring) * .9); } .hero__deck .c3 { width: 120%; margin-inline: -10%; }
   .hero__side { justify-items: start; margin-top: 18px; } .hero__side .hero__btns { width: 100%; }
 }
-@media (max-width: 400px) { .sec-title { font-size: 25px; } }
+@media (max-width: 400px) { .sec-title { font-size: 25px; } .logo__mark { display: none; } }
 /* в Unbounded нет казахских букв */
 html:lang(kk) { --font-d: 'Geologica', 'Onest', sans-serif; }
 html:lang(kk) .hero__title { letter-spacing: -.045em; }
